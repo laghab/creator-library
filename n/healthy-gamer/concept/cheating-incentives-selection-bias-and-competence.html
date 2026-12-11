@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cheating incentives, selection bias, and competence erosion — Healthy Gamer</title>
+<meta name="description" content="Why cheating is an efficient way to get outcomes without skills, why research only sees the cheaters who get caught, and why effectiveness and rightness are separate axes.">
+<meta name="asset-ver" content="06058edb">
+<link rel="stylesheet" href="../../../assets/style.css?v=06058edb">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%23000'/><g fill='none' stroke='%233cd9b3' stroke-width='2'><rect x='4' y='9' width='6' height='17'/><rect x='22' y='12' width='6' height='14'/></g><rect x='13' y='5' width='6' height='21' fill='%233cd9b3'/></svg>">
+<script>try{var t=localStorage.getItem("ckl-theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body data-root="../../.." class=" has-note">
+
+<svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<!-- Original glyph suite. Monochrome line / pixel artwork: 1.75px strokes,
+     open rectangles, stepped corners, terminal squares. Designed for this
+     library; not copied from any icon set. -->
+<symbol id="g-mark" viewBox="0 0 24 24">
+  <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter">
+    <rect x="5" y="5" width="14" height="14"/>
+    <rect x="8" y="8" width="8" height="2"/>
+    <rect x="8" y="14" width="6" height="2"/>
+    <path d="M14 8v2M14 12v2"/>
+  </g>
+</symbol>
+<symbol id="g-home" viewBox="0 0 24 24">
+  <g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter">
+    <path d="M6 6h6v6H6zM12 6h6v6h-6z"/>
+    <path d="M6 12h6v6H6zM12 12h6v6h-6z"/>
+    <path d="M10 2l2 2 2-2M10 22l2-2 2 2"/>
+  </g>
+</symbol>
+<symbol id="g-rule" viewBox="0 0 24 24">
+  <g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square">
+    <rect x="4" y="4" width="16" height="16"/>
+    <path d="M8 9h8M8 13h6M8 17h4"/>
+    <path d="M20 4v2M22 8v2"/>
+  </g>
+</symbol>
+<symbol id="g-search" viewBox="0 0 24 24">
+  <g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter">
+    <rect x="5" y="5" width="10" height="10"/>
+    <path d="M12.5 12.5l5 5M5 5h2v2M15 15h-2v-2"/>
+  </g>
+</symbol>
+<symbol id="g-source" viewBox="0 0 24 24">
+  <g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter">
+    <rect x="4" y="4" width="16" height="16"/>
+    <path d="M12 4v16M4 12h16"/>
+    <path d="M8 8h4v2H8zM8 14h4v2H8z"/>
+  </g>
+</symbol>
+<symbol id="g-concept" viewBox="0 0 24 24">
+  <g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter">
+    <rect x="5" y="5" width="14" height="14"/>
+    <path d="M9 9h2v2H9zM13 9h2v2h-2zM9 13h2v2H9zM13 13h2v2h-2z"/>
+    <path d="M11 5l1-1M11 5l-1-1M11 5v-2M19 5v2M19 5l1-1M19 5l-1-1"/>
+  </g>
+</symbol>
+<symbol id="g-creator" viewBox="0 0 24 24">
+  <g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter">
+    <rect x="5" y="4" width="14" height="16"/>
+    <path d="M9 10h2M13 10h2M9 14h2v2H9zM13 14h2v2h-2z"/>
+    <path d="M12 4v2M12 22v-2"/>
+  </g>
+</symbol>
+<symbol id="g-menu" viewBox="0 0 24 24">
+  <g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square">
+    <rect x="5" y="6" width="14" height="2"/>
+    <rect x="5" y="12" width="10" height="2"/>
+    <rect x="5" y="16" width="14" height="2"/>
+  </g>
+</symbol>
+<symbol id="g-close" viewBox="0 0 24 24">
+  <g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter">
+    <path d="M6 6l12 12M18 6l-12 12"/>
+    <rect x="10" y="10" width="4" height="4"/>
+  </g>
+</symbol>
+<symbol id="g-theme" viewBox="0 0 24 24">
+  <g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter">
+    <rect x="4" y="4" width="16" height="16"/>
+    <circle cx="12" cy="12" r="2" fill="currentColor"/>
+    <path d="M12 4v2M12 18v2M4 12h2M18 12h2"/>
+    <path d="M6.34 6.34l1.42 1.42M16.24 16.24l1.42 1.42M6.34 17.66l1.42-1.42M16.24 7.76l1.42-1.42"/>
+  </g>
+</symbol>
+<symbol id="g-external" viewBox="0 0 24 24">
+  <g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter">
+    <rect x="4" y="4" width="14" height="14"/>
+    <path d="M14 4v6M18 8h-6"/>
+    <path d="M18 8l-4 4M18 8l4-4"/>
+  </g>
+</symbol>
+<symbol id="g-link" viewBox="0 0 24 24">
+  <g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter">
+    <rect x="6" y="6" width="6" height="6"/>
+    <rect x="12" y="12" width="6" height="6"/>
+    <path d="M12 6v6M6 12h6"/>
+    <path d="M12 6l-2-2M12 6l2-2M18 12l2 2M18 12l2-2"/>
+  </g>
+</symbol>
+<symbol id="g-chapter" viewBox="0 0 24 24">
+  <g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter">
+    <rect x="5" y="5" width="14" height="2"/>
+    <rect x="5" y="11" width="10" height="2"/>
+    <rect x="5" y="17" width="16" height="2"/>
+    <rect x="17" y="5" width="2" height="16"/>
+  </g>
+</symbol>
+</svg>
+
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <button class="rail-toggle" aria-label="Toggle library" aria-expanded="false" aria-controls="rail" data-rail>
+    <svg class="glyph" width="18" height="18" aria-hidden="true"><use href="#g-menu"></use></svg>
+  </button>
+  <a class="brand" href="../../../index.html" aria-label="Creator Knowledge Library">
+    <span class="brand-mark"><svg class="glyph" width="22" height="22" aria-hidden="true"><use href="#g-mark"></use></svg></span>
+    <span class="brand-text">Creator Knowledge Library</span>
+  </a>
+  <nav class="topnav" aria-label="Site">
+    <a href="../../../index.html">Library</a>
+    <a href="../../../how-to-read.html">How to read</a>
+  </nav>
+  <button class="search-btn" data-search-open aria-label="Search the library">
+    <svg class="glyph" width="15" height="15" aria-hidden="true"><use href="#g-search"></use></svg>
+    <span>Search</span><kbd>/</kbd>
+  </button>
+  <button class="icon-btn" data-theme-toggle aria-label="Switch colour scheme">
+    <svg class="glyph" width="17" height="17" aria-hidden="true"><use href="#g-theme"></use></svg>
+  </button>
+</header>
+<div class="shell">
+<aside class="rail" id="rail" data-rail-panel>
+  <nav class="rail-nav" aria-label="Library">
+    <a class="rail-home" href="../../../index.html"><svg class="glyph" width="16" height="16" aria-hidden="true"><use href="#g-home"></use></svg><span>Library home</span></a>
+    <a href="../../../how-to-read.html"><svg class="glyph" width="16" height="16" aria-hidden="true"><use href="#g-rule"></use></svg><span>How to read</span></a>
+  </nav>
+  <p class="rail-label">Collections</p>
+  <div class="rail-creator active"><a class="rail-name" href="../../../creators/healthy-gamer/index.html" title="87 sources, 94 concepts"><svg class="glyph" width="15" height="15" aria-hidden="true"><use href="#g-creator"></use></svg><span class="rn-text">Healthy Gamer</span><span class="rn-count"><span>87</span><span>94</span></span></a></div><div class="rail-creator "><a class="rail-name" href="../../../creators/julien-himself/index.html" title="6 sources, 7 concepts"><svg class="glyph" width="15" height="15" aria-hidden="true"><use href="#g-creator"></use></svg><span class="rn-text">Julien Himself</span><span class="rn-count"><span>6</span><span>7</span></span></a></div>
+  <div class="rail-foot">
+    <p>Notes summarize public work and link to the original. Nothing here is a transcript.</p>
+  </div>
+</aside>
+<main id="main" class="main">
+
+<div class="note-wrap">
+<article class="note">
+  <header class="note-head">
+    <nav class="crumbs"><a href="../../../index.html">Library</a><span class="sep">/</span><a href="../../../creators/healthy-gamer/index.html">Healthy Gamer</a><span class="sep">/</span><span>Concept</span></nav>
+    <h1>Cheating incentives, selection bias, and competence erosion</h1>
+    <p class="lede">Why cheating is an efficient way to get outcomes without skills, why research only sees the cheaters who get caught, and why effectiveness and rightness are separate axes.</p>
+    <div class="note-meta"><div><dt>Tags</dt><dd>cheating, incentives, ai, selection-bias, sociopathy, competence</dd></div></div>
+    <div class="note-actions"></div>
+  </header>
+
+  <section class="glance has-text" data-glance>
+    <p class="glance-label">At a glance</p>
+    <p class="glance-text">Dr. K's answer to "why do students cheat?" is uncomfortably simple: because it works. Cheating is the efficient route to outcomes, and the surrounding world visibly rewards it—corruption at the top, credit flowing to whoever presents the work, people failing upward. At the same time, research on cheating and sociopathy studies only the people who got caught, so the most effective cheaters are invisible by construction. He separates two questions that people conflate: whether cheating is right, and whether it works. It is usually not right, and it is often effective—especially at the margins, and especially when the cheater stays small.</p>
+    <div class="glance-ideas"><ul class="ki-list"><li><a href="#point-cheating-buys-outcomes-not-capacity"><svg class="glyph" width="12" height="12" aria-hidden="true"><use href="#g-chapter"></use></svg><span class="ki-label">Cheating buys outcomes, not capacity</span></a></li><li><a href="#point-ai-is-breadth-without-depth"><svg class="glyph" width="12" height="12" aria-hidden="true"><use href="#g-chapter"></use></svg><span class="ki-label">AI is breadth without depth</span></a></li><li><a href="#point-the-incentive-ladder"><svg class="glyph" width="12" height="12" aria-hidden="true"><use href="#g-chapter"></use></svg><span class="ki-label">The incentive ladder</span></a></li><li><a href="#point-selection-bias-in-the-science-of-cheating"><svg class="glyph" width="12" height="12" aria-hidden="true"><use href="#g-chapter"></use></svg><span class="ki-label">Selection bias in the science of cheating</span></a></li><li><a href="#point-the-first-cheater-wins"><svg class="glyph" width="12" height="12" aria-hidden="true"><use href="#g-chapter"></use></svg><span class="ki-label">The first cheater wins</span></a></li><li><a href="#point-right-and-effective-are-independent-axes"><svg class="glyph" width="12" height="12" aria-hidden="true"><use href="#g-chapter"></use></svg><span class="ki-label">Right and effective are independent axes</span></a></li><li><a href="#point-what-protects-the-successful-cheater"><svg class="glyph" width="12" height="12" aria-hidden="true"><use href="#g-chapter"></use></svg><span class="ki-label">What protects the successful cheater</span></a></li><li><a href="#point-cheating-is-efficiency-by-another-name"><svg class="glyph" width="12" height="12" aria-hidden="true"><use href="#g-chapter"></use></svg><span class="ki-label">Cheating is efficiency by another name</span></a></li></ul></div>
+  </section>
+
+  <div class="prose">
+    <section id="source-grounded-points" class=""><h2>Source-grounded points</h2><ul>
+<li class="point" id="point-cheating-buys-outcomes-not-capacity"><strong>Cheating buys outcomes, not capacity:</strong> The orthopedic surgeon's reply that Dr. K endorses says cheaters "scam themselves out of the one thing they are actually paying for"—the ability to handle pressure and master a subject—and graduate with "a fake map and no compass" (<a href="../source/we-need-to-talk-about-the-ai-cheating-epidemic.html">We Need To Talk About The AI Cheating Epidemic</a>, <code class="ts" data-t="0052">00:52–01:53</code>).</li>
+<li class="point" id="point-ai-is-breadth-without-depth"><strong>AI is breadth without depth:</strong> Dr. K argues AI supplies shallow-to-medium expertise in almost anything but not deep knowledge, describing it as "Google 2.0" rather than a substitute for learning a field (<a href="../source/we-need-to-talk-about-the-ai-cheating-epidemic.html">We Need To Talk About The AI Cheating Epidemic</a>, <code class="ts" data-t="0242">02:42–03:15</code>).</li>
+<li class="point" id="point-the-incentive-ladder"><strong>The incentive ladder:</strong> Steal $30,000 and go to jail; steal $100 million and get a fine; steal a billion and get a bailout (<a href="../source/we-need-to-talk-about-the-ai-cheating-epidemic.html">We Need To Talk About The AI Cheating Epidemic</a>, <code class="ts" data-t="0334">03:34–03:58</code>). Academia mirrors it: credit flows to the top, group members contribute nothing, people fail upward and email others' decks as their own (<a href="../source/we-need-to-talk-about-the-ai-cheating-epidemic.html">We Need To Talk About The AI Cheating Epidemic</a>, <code class="ts" data-t="0432">04:32–05:53</code>).</li>
+<li class="point" id="point-selection-bias-in-the-science-of-cheating"><strong>Selection bias in the science of cheating:</strong> Sociopathy research is drawn from prisons because that is where large samples exist—so it studies "stupid sociopaths," the ones who were caught (<a href="../source/we-need-to-talk-about-the-ai-cheating-epidemic.html">We Need To Talk About The AI Cheating Epidemic</a>, <code class="ts" data-t="0632">06:32–07:43</code>). The USMLE Nepal ring makes the point: the test center sold access, scores of 270–280 appeared, and everything was voided once the signal got loud (<a href="../source/we-need-to-talk-about-the-ai-cheating-epidemic.html">We Need To Talk About The AI Cheating Epidemic</a>, <code class="ts" data-t="0853">08:53–10:43</code>).</li>
+<li class="point" id="point-the-first-cheater-wins"><strong>The first cheater wins:</strong> The first person through the scheme gets the residency; the ones who follow create the pattern that exposes everyone (<a href="../source/we-need-to-talk-about-the-ai-cheating-epidemic.html">We Need To Talk About The AI Cheating Epidemic</a>, <code class="ts" data-t="1045">10:45–10:58</code>).</li>
+<li class="point" id="point-right-and-effective-are-independent-axes"><strong>Right and effective are independent axes:</strong> Dr. K insists he is not advocating cheating, says most doctors and most of the top 25% do not cheat, and still argues that moral disapproval does not make cheating ineffective (<a href="../source/we-need-to-talk-about-the-ai-cheating-epidemic.html">We Need To Talk About The AI Cheating Epidemic</a>, <code class="ts" data-t="1227">12:27–13:24</code>).</li>
+<li class="point" id="point-what-protects-the-successful-cheater"><strong>What protects the successful cheater:</strong> Not greed, not ego. The ones who avoid detection know when to stop, keep narcissism in check, and combine high conscientiousness with low neuroticism—so they stay below the threshold where the signal becomes noticeable (<a href="../source/we-need-to-talk-about-the-ai-cheating-epidemic.html">We Need To Talk About The AI Cheating Epidemic</a>, <code class="ts" data-t="1345">13:45–15:18</code>).</li>
+<li class="point" id="point-cheating-is-efficiency-by-another-name"><strong>Cheating is efficiency by another name:</strong> It is "getting the fruits of labor without the labor," which corporate language calls efficiency, optimization, and minimizing the denominator—and it only becomes a problem when you are stupid enough to get caught (<a href="../source/we-need-to-talk-about-the-ai-cheating-epidemic.html">We Need To Talk About The AI Cheating Epidemic</a>, <code class="ts" data-t="1536">15:36–16:08</code>).</li>
+</ul></section>
+<section id="practices-mentioned" class=""><h2>Practices mentioned</h2><ul>
+<li><strong>Ask what the shortcut costs in capacity:</strong> When tempted to skip the work, name the specific ability that will not develop—handling pressure, diagnosing an ambiguous situation, judging when you are wrong (<a href="../source/we-need-to-talk-about-the-ai-cheating-epidemic.html">We Need To Talk About The AI Cheating Epidemic</a>, <code class="ts" data-t="0052">00:52–01:53</code>).</li>
+<li><strong>Treat AI output as breadth, not mastery:</strong> Use it to survey or draft, but do not mistake fluent coverage of a topic for the depth needed in high-stakes judgment (<a href="../source/we-need-to-talk-about-the-ai-cheating-epidemic.html">We Need To Talk About The AI Cheating Epidemic</a>, <code class="ts" data-t="0242">02:42–03:15</code>).</li>
+<li><strong>Watch for the credit-capture pattern around you:</strong> Notice who presents whose work, and expect it to be rewarded unless someone tracks contribution (<a href="../source/we-need-to-talk-about-the-ai-cheating-epidemic.html">We Need To Talk About The AI Cheating Epidemic</a>, <code class="ts" data-t="0507">05:07–05:53</code>).</li>
+</ul></section>
+<section id="limits-and-context" class="meta-section"><h2>Limits and context</h2><ul>
+<li><strong>Descriptive, not prescriptive:</strong> Dr. K repeatedly disclaims endorsement and separates explaining an incentive from recommending it (<a href="../source/we-need-to-talk-about-the-ai-cheating-epidemic.html">We Need To Talk About The AI Cheating Epidemic</a>, <code class="ts" data-t="1227">12:27–12:37</code>).</li>
+<li><strong>Unverified figures:</strong> The 40% AI-use rate, the "top 25%" claim, and the USMLE score numbers are as presented in the video and not independently checked here.</li>
+<li><strong>Anecdote-heavy:</strong> Several illustrations (the Belize boat, the toll-contract bribe, the patient's boss) are clinical or personal anecdotes used to make a structural point.</li>
+<li><strong>Editorial disclaimer:</strong> Educational commentary, not guidance on academic or professional conduct.</li>
+</ul></section>
+<section id="related" class=""><h2>Related</h2><ul>
+<li><a href="workplace-credit-optics-and-narrative.html">Workplace credit optics and narrative</a></li>
+<li><a href="elite-mindset-and-sustainable-excellence.html">Elite mindset and sustainable excellence</a></li>
+<li><a href="toxic-bosses-power-dynamics-and-sailing.html">Toxic bosses, power dynamics, and sailing</a></li>
+</ul></section>
+  </div>
+
+  <footer class="note-foot">
+    <p>Note status: <strong>reviewed</strong>. Rendered from <code>creators/healthy-gamer/concepts/cheating-incentives-selection-bias-and-competence.md</code>.</p>
+    <a href="../../../creators/healthy-gamer/index.html">More from Healthy Gamer</a>
+  </footer>
+</article>
+
+<aside class="note-rail">
+  <div class="rail-box toc-box"><p class="rail-box-title">On this page</p><ul class="rail-links toc"><li><a href="#source-grounded-points">Source-grounded points</a></li><li><a href="#practices-mentioned">Practices mentioned</a></li><li><a href="#limits-and-context">Limits and context</a></li><li><a href="#related">Related</a></li></ul></div>
+  <div class="rail-box"><p class="rail-box-title">Linked from</p><ul class="rail-links"><li><a href="elite-mindset-and-sustainable-excellence.html">Elite mindset and sustainable excellence</a></li><li><a href="toxic-bosses-power-dynamics-and-sailing.html">Toxic bosses, power dynamics, and navigating manipulation</a></li><li><a href="../source/we-need-to-talk-about-the-ai-cheating-epidemic.html">We Need To Talk About The AI Cheating Epidemic</a></li><li><a href="workplace-credit-optics-and-narrative.html">Workplace credit, optics, and controlling the narrative</a></li></ul></div>
+  <div class="rail-box rail-note"><p class="rail-box-title">Reading rule</p><p>If a claim here is not in the source at the cited timestamp, treat it as a bug and tell me.</p></div>
+</aside>
+</div>
+
+</main>
+</div>
+<footer class="site-foot">
+  <div>
+    <p class="foot-brand"><svg class="glyph" width="18" height="18" aria-hidden="true"><use href="#g-mark"></use></svg> Creator Knowledge Library</p>
+    <p class="foot-note">Notes summarize public work and link to the original. Nothing on this site is a transcript.</p>
+    <p class="foot-note">Every claim carries a timestamp; the Markdown notes are the source of this site.</p>
+  </div>
+  <div class="foot-art">
+<svg viewBox="0 0 300 120" fill="none" aria-hidden="true">
+  <g stroke="currentColor" stroke-width="1.75">
+    <rect x="6" y="66" width="46" height="30"/>
+    <rect x="70" y="30" width="58" height="24"/>
+    <rect x="152" y="66" width="42" height="34"/>
+    <rect x="214" y="16" width="38" height="20"/>
+    <rect x="250" y="70" width="44" height="30"/>
+    <path d="M52 81h18V46h0M128 42h16v34h8M194 83h20V36h0M232 80h18v4h0"/>
+    <path d="M118 70h24v16h10"/>
+  </g>
+  <path d="M202 44h10v10h-10z" fill="currentColor"/>
+</svg>
+</div>
+</footer>
+<div class="search-modal" data-search-modal hidden>
+  <div class="search-panel" role="dialog" aria-modal="true" aria-label="Search">
+    <div class="search-row">
+      <svg class="glyph" width="17" height="17" aria-hidden="true"><use href="#g-search"></use></svg>
+      <input type="search" placeholder="Search ideas, sources, phrases…" data-search-input autocomplete="off" spellcheck="false">
+      <kbd>esc</kbd>
+    </div>
+    <div class="search-results" data-search-results></div>
+    <div class="search-foot"><span><kbd>↑</kbd><kbd>↓</kbd> to move</span><span><kbd>↵</kbd> to open</span></div>
+  </div>
+</div>
+<script src="../../../assets/app.js?v=06058edb" defer></script>
+</body>
+</html>
